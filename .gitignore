@@ -1,7 +1,0 @@
-node_modules/
-pnpm-lock.yaml
-.env
-dist/
-.DS_Store
-.vscode/
-coverage/
